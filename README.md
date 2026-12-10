@@ -6,9 +6,11 @@ Cross-platform Windows and Linux desktop shell built on Qt Quick (QML), featurin
 
 ## Showcase
 
-[![AtlasES Walkthrough Video](screenshots/showcase-thumb.png)](https://github.com/EverVerity/AtlasES/releases/download/v2.0.5/AtlasES-Showcase.mp4)
 
-> Click the preview above to watch or download the full walkthrough video ([AtlasES-Showcase.mp4](https://github.com/EverVerity/AtlasES/releases/download/v2.0.5/AtlasES-Showcase.mp4)).
+
+Uploading AtlasES-Showcase-GitHub.mp4…
+
+
 
 ---
 
