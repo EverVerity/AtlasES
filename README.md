@@ -8,7 +8,9 @@ Cross-platform Windows and Linux desktop shell built on Qt Quick (QML), featurin
 
 
 
-Uploading AtlasES-Showcase-GitHub.mp4…
+
+https://github.com/user-attachments/assets/40c41a28-e33c-458c-b1eb-df9bc6f94230
+
 
 
 
