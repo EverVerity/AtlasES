@@ -1,0 +1,10 @@
+[package]
+name = "atlases-launcher"
+version = "2.0.5"
+edition = "2021"
+description = "Native bootstrapper and taskbar watchdog interface for AtlasES"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
