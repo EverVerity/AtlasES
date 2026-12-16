@@ -63,14 +63,18 @@ https://github.com/user-attachments/assets/40c41a28-e33c-458c-b1eb-df9bc6f94230
 
 ---
 
-## Availability & Distribution
+## Installation & Updates
 
-This repository serves as the official documentation and showcase page for **AtlasES**. Standalone installer and portable binaries are not distributed publicly via GitHub Releases.
+Download the latest release binaries from the [Releases](https://github.com/EverVerity/AtlasES/releases/latest) page:
+
+1. **Fresh Install**: Run `AtlasES-Setup.exe` (installs to `%LOCALAPPDATA%\Programs\AtlasES` without requiring administrator privileges) or extract `AtlasES-Windows-Portable.zip`.
+2. **Update to v2.0.5**: Run `AtlasES-Guncelle-2.0.5.exe` after installation. The offline delta updater patches `2.0.3-rc1` / `2.0.4-rc1` to `2.0.5` while preserving notes, pairing state, and settings, backing up the previous binary as `AtlasES.previous.exe`.
+3. **System Notifications (Optional)**: Run `Enable-Notifications.ps1` once to register the MSIX package identity required by Windows 11 for system notification history access.
 
 ### Lifecycle & Removal
 - Closing the Control Hub (`X` or `Alt+F4`) dismisses only the hub window while keeping the top notch and bottom taskbar active.
 - Full exit is available via the system tray menu, restoring the native Windows taskbar cleanly.
-- User configuration and notes remain stored locally under `%LOCALAPPDATA%\AtlasES`.
+- Run `Uninstall.exe` to remove the application cleanly. User configuration and notes remain stored locally under `%LOCALAPPDATA%\AtlasES`.
 
 ---
 
